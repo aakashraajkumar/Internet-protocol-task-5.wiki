@@ -88,11 +88,6 @@ A DHCP release message is sent by the client to cancel the lease on an IP addres
 
 **n.Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the purpose of those ARP packets.**
 
-
-
-
-
-
-
+![Screenshot_2](https://github.com/aakashraajkumar/Internet-protocol-task-5/assets/73184652/a4d3616f-4f4c-4d16-8b30-845c88711494)
 
 
